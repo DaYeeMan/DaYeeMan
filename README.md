@@ -1,4 +1,4 @@
-Quantitative Finance and Machine Learning Enthusiast
+Quantitative Finance and Machine Learning Enthusiast\
 Check out Capital Canvas [here](https://capitalcanvas.org)
 
 ## Socials:
