@@ -1,4 +1,5 @@
 Quantitative Finance and Machine Learning Enthusiast
+Check out Capital Canvas [here](https://capitalcanvas.org)
 
 ## Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emmanuel-zhang-972986355/) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@emmanuelzhang) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=tiktok&logoColor=white)](https://www.tiktok.com/@dym_e)
