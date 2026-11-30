@@ -1,4 +1,5 @@
 Quantitative Finance and Machine Learning Enthusiast\
+After Effects Editor\
 Check out Capital Canvas [here](https://capitalcanvas.org)
 
 ## Socials:
